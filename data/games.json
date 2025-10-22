@@ -1,0 +1,101 @@
+{
+  "Drop Away": {
+    "template": "Closed Grid",
+    "mechanics": [
+      "holes",
+      "absorb matching colored characters",
+      "move holes",
+      "time-based"
+    ],
+    "elements": {
+      "controllable": "colored holes",
+      "targets": "colored characters",
+      "obstacles": "other holes/characters"
+    }
+  },
+  "Sky Rush": {
+    "template": "Closed Grid",
+    "mechanics": [
+      "buses",
+      "exit gates",
+      "passenger queues",
+      "move buses",
+      "time-based"
+    ],
+    "elements": {
+      "controllable": "colored buses",
+      "targets": "passenger queues",
+      "obstacles": "other buses"
+    }
+  },
+  "Gecko Out": {
+    "template": "Closed Grid (irregular)",
+    "mechanics": [
+      "snakes/geckos",
+      "move through maze",
+      "match holes",
+      "time-based"
+    ],
+    "elements": {
+      "controllable": "snakes",
+      "targets": "colored holes",
+      "obstacles": "maze walls/other snakes"
+    }
+  },
+  "Park Match": {
+    "template": "Three-Layer",
+    "mechanics": [
+      "cars",
+      "center parking processing",
+      "passenger queues",
+      "space-based"
+    ],
+    "elements": {
+      "controllable": "cars",
+      "targets": "passenger queues",
+      "obstacles": "limited parking slots"
+    }
+  },
+  "Block Jam": {
+    "template": "Two-Layer",
+    "mechanics": [
+      "block characters",
+      "parking spots",
+      "match-3 clearing",
+      "space-based"
+    ],
+    "elements": {
+      "controllable": "blocky characters",
+      "targets": "parking spots",
+      "obstacles": "limited parking"
+    }
+  },
+  "Knit Out": {
+    "template": "Three-Layer",
+    "mechanics": [
+      "threads",
+      "processing slots",
+      "knits that pull thread",
+      "space-based"
+    ],
+    "elements": {
+      "controllable": "knits/thread holders",
+      "targets": "thread stacks",
+      "obstacles": "limited processing slots"
+    }
+  },
+  "Crowd Express": {
+    "template": "Three-Layer",
+    "mechanics": [
+      "directional buses",
+      "parking spots",
+      "passenger boarding",
+      "space-based"
+    ],
+    "elements": {
+      "controllable": "directional buses",
+      "targets": "passenger queues",
+      "obstacles": "traffic blocking"
+    }
+  }
+}
